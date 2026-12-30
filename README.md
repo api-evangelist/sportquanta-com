@@ -64,5 +64,147 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SportQuanta is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://sportquanta.com/
+SportQuanta provides comprehensive sports data APIs delivering live scores, schedules, standings, player statistics, and betting odds across a wide range of competitions. The platform is designed for developers building sports products, analytics tools, and betting applications, offering reliable real‑time and historical data with clear documentation and a free trial to get started.
+
+**Areas:** Sports · Data · API · LiveScores · Betting
+
+## SportQuanta on APIs.io
+
+Everything profiled for SportQuanta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sportquanta-com/](https://apis.io/providers/sportquanta-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [SportQuanta KBO API](https://apis.io/apis/sportquanta-com/sportquanta-com-kbo-api/) — The KBO API from SportQuanta, for kbo.
+- [SportQuanta MLB API](https://apis.io/apis/sportquanta-com/sportquanta-com-mlb-api/) — The MLB API from SportQuanta, for mlb.
+- [SportQuanta NFL API](https://apis.io/apis/sportquanta-com/sportquanta-com-nfl-api/) — The NFL API from SportQuanta, for nfl.
+- [SportQuanta NPB API](https://apis.io/apis/sportquanta-com/sportquanta-com-npb-api/) — The NPB API from SportQuanta, for npb.
+- [SportQuanta Public API](https://apis.io/apis/sportquanta-com/sportquanta-com-public-api-api/) — Bearer token endpoints for token introspection and tenant context lookup.
+- [SportQuanta Service Meta API](https://apis.io/apis/sportquanta-com/sportquanta-com-service-meta-api/) — Health, readiness, and metadata endpoints shared across backend services.
+- [SportQuanta Sportquanta Catalog API](https://apis.io/apis/sportquanta-com/sportquanta-com-sportquanta-catalog-api/) — Sportquanta catalog endpoints — sports, leagues, bookmakers, prop markets. Free; do not consume monthly quota.
+- [SportQuanta Sportquanta Data API](https://apis.io/apis/sportquanta-com/sportquanta-com-sportquanta-data-api/) — Sportquanta per-league reads — games, teams, players, venues. Billed against the org's monthly quota.
+- [SportQuanta Sportquanta Signals API](https://apis.io/apis/sportquanta-com/sportquanta-com-sportquanta-signals-api/) — Settlement grades, closing quotes, and divergence. Requires the signals entitlement, included in Max.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SportQuanta Agentic Access](https://apis.io/agentic-access/sportquanta-com/sportquanta-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sportquanta Com Context](https://apis.io/jsonld/sportquanta-com/sportquanta-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SportQuanta API Rules](https://apis.io/rules/sportquanta-com/sportquanta-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SportQuanta Authentication](https://apis.io/security/sportquanta-com/sportquanta-com-authentication/)
+- [SportQuanta Domain Security](https://apis.io/security/sportquanta-com/sportquanta-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SportQuanta Plans Pricing](https://apis.io/plans/sportquanta-com/sportquanta-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SportQuanta Rate Limits](https://apis.io/rate-limits/sportquanta-com/sportquanta-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sportquanta.com/)
+- [Documentation](https://docs.sportquanta.com)
+- [Getting started](https://docs.sportquanta.com/quickstart/)
+- [API reference](https://docs.sportquanta.com/llms.txt)
+- [Pricing](https://sportquanta.com/pricing)
+- [Changelog](https://docs.sportquanta.com/changelog/)
+- [Blog](https://sportquanta.com/blog)
+- [Terms of service](https://sportquanta.com/terms)
+- [Privacy policy](https://sportquanta.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 66.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.4 |
+| Developer ergonomics | 41.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 39.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sportquanta-com/](https://apis.io/providers/sportquanta-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SportQuanta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sportquanta-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
